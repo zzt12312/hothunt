@@ -15,6 +15,11 @@ const routes = [
     path: '/xhs',
     name: 'XhsHot',
     component: () => import('@/views/XhsHot.vue')
+  },
+  {
+    path: '/trend',
+    name: 'TrendDashboard',
+    component: () => import('@/views/TrendDashboard.vue')
   }
 ]
 
