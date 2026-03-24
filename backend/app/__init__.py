@@ -1,6 +1,7 @@
 from flask import Flask
 from flask_cors import CORS
 from app.config import Config
+from app.models import db
 
 
 def create_app(config_class=Config):
@@ -13,6 +14,10 @@ def create_app(config_class=Config):
     @app.route('/api/health')
     def health_check():
         return {'status': 'ok'}
+
+    db.init_app(app)
+    with app.app_context():
+        db.create_all()
 
     from app.routes import register_routes
     register_routes(app)
