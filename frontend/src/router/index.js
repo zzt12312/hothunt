@@ -5,6 +5,11 @@ const routes = [
     path: '/',
     name: 'Home',
     component: () => import('@/views/HomeView.vue')
+  },
+  {
+    path: '/video',
+    name: 'VideoSummary',
+    component: () => import('@/views/VideoSummary.vue')
   }
 ]
 
