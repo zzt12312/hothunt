@@ -10,6 +10,11 @@ const routes = [
     path: '/video',
     name: 'VideoSummary',
     component: () => import('@/views/VideoSummary.vue')
+  },
+  {
+    path: '/xhs',
+    name: 'XhsHot',
+    component: () => import('@/views/XhsHot.vue')
   }
 ]
 
